@@ -20,4 +20,4 @@ Remover qualquer veículo da base de dados, ela valida se o veiculo existe antes
 
 ### Leitura 
 
-Listar todos os veiculoas da base de dados, formatando em uma lista para melhor visualização.
+Listar todos os veiculos da base de dados, formatando em uma lista para melhor visualização.
